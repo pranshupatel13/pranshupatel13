@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-- 🎯 AI/ML Engineer Intern at **TomatoVation**, building Machine Learning and Generative AI solutions, including NLP and LLM-based applications.
+- 🎯 AI/ML Engineer at **TomatoVation**, building Machine Learning and Generative AI solutions, including NLP and LLM-based applications.
 - 🛰️ Former Research Intern at the **Space Application Centre, ISRO**, where I developed deep learning models for multimodal (SAR–Optical) image fusion.
 - 🎓 B.E. in Information Technology (CGPA: 8.07) with a Minor in Internet of Things, from CVM University.
 - 🔭 Interested in Computer Vision, Deep Learning, and applied NLP/LLM systems.
