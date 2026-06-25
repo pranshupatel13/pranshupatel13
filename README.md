@@ -22,7 +22,7 @@
 
 | Organization | Role | Duration |
 |---|---|---|
-| **TomatoVation** | AI/ML Engineer Intern | Present |
+| **TomatoVation** | AI/ML Engineer | Present |
 | **Space Application Centre, ISRO** | Research Intern | 01/2025 – 05/2025 |
 | **Tech Elecon Private Limited** | Summer Intern | 05/2024 – 06/2024 |
 
